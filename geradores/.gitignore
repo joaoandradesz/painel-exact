@@ -1,0 +1,10 @@
+# Dados e saídas ficam no Google Drive (Bases dos painéis/Exact), não no repositório
+dados.json
+dados_caixa.json
+estimativa.json
+ota_receber.json
+omie/
+*.html
+# Nunca versionar credenciais
+*credenciais*
+.omie_*
